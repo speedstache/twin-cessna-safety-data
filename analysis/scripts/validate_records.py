@@ -31,7 +31,7 @@ import yaml
 RE_FRONT_MATTER = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 
 # ---- Scope (fleet-wide) ----
-ALLOWED_MODELS = {"C310", "C320", "C340", "C402", "C414", "C421"}
+ALLOWED_MODELS = {"C310", "C320", "C340", "C402", "C414", "C421", "B58P"}
 ALLOWED_SOURCES = {"NTSB", "ASRS", "FAA", "Other"}
 ALLOWED_OPERATION = {91, 135}
 

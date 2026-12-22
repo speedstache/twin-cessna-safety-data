@@ -33,6 +33,7 @@ C340
 C402
 C414
 C421
+B58P
 Purpose: Aircraft model family.
 
 variant
